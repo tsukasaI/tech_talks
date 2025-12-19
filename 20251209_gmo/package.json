@@ -1,0 +1,13 @@
+{
+  "name": "go-orm-comparison-lt",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "slidev",
+    "build": "slidev build",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.8.0",
+    "@slidev/theme-default": "latest"
+  }
+}
